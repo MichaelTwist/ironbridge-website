@@ -112,3 +112,6 @@ footer a{color:#8CC4FA}
 .legal h2{font-size:22px;margin-top:1.8em}
 .legal ul{padding-left:1.2em;max-width:66ch}
 .legal li{margin-bottom:8px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#err{display:none;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);padding:16px 18px;border-radius:4px}
+button.btn:disabled{opacity:.7;cursor:wait}

@@ -123,12 +123,14 @@
         </div>
         <div class="row2">
           <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
-          <div><label for="s">Business size</label><select id="s" name="size"><option>1 to 9 people</option><option>10 to 49 people</option><option>50 to 249 people</option><option>250 or more</option></select></div>
+          <div><label for="s">Business size</label><select id="s" name="size"><option value="">Prefer not to say</option><option value="1-9">1 to 9 people</option><option value="10-49">10 to 49 people</option><option value="50-249">50 to 249 people</option><option value="250+">250 or more</option></select></div>
         </div>
-        <div><label for="m">What would you like to improve?</label><textarea id="m" name="message" rows="5"></textarea></div>
+        <div><label for="m">What would you like to improve?</label><textarea id="m" name="message" rows="5" required></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="w">Leave this empty</label><input id="w" name="website" tabindex="-1" autocomplete="off"></div>
         <p class="note">We only use these details to reply to you. See our <a href="privacy.html">privacy notice</a>.</p>
         <button class="btn p" type="submit">Send enquiry</button>
-        <div id="sent" role="status">Thanks. In the live site this will reach us directly. This prototype doesn't send anything yet.</div>
+        <div id="sent" role="status">Thanks for getting in touch. We'll reply within two working days.</div>
+        <div id="err" role="alert">Sorry, something went wrong sending that. Please check your details and try again.</div>
       </form>
     </div>
   </section>
@@ -145,13 +147,25 @@
   </div>
 </footer>
 
+<script src="assets/config.js"></script>
 <script>
 {
-  const f=document.getElementById('enq'),ok=document.getElementById('sent');
-  f.addEventListener('submit',e=>{
+  const f=document.getElementById('enq'),ok=document.getElementById('sent'),err=document.getElementById('err'),btn=f.querySelector('button');
+  const cfg=window.IB_CONFIG||{};
+  const val=id=>document.getElementById(id).value.trim();
+  f.addEventListener('submit',async e=>{
     e.preventDefault();
+    err.style.display='none';
     if(!f.reportValidity())return;
-    ok.style.display='block';
+    const body={p_name:val('n'),p_email:val('e'),p_message:val('m'),p_company:val('c')||null,p_business_size:val('s')||null,p_honeypot:val('w')};
+    if(!cfg.supabaseUrl||!cfg.supabasePublishableKey){ok.textContent='Preview only: this prototype is not connected yet, so nothing was sent.';ok.style.display='block';return}
+    btn.disabled=true;btn.textContent='Sending...';
+    try{
+      const r=await fetch(cfg.supabaseUrl.replace(/\/$/,'')+'/rest/v1/rpc/submit_enquiry',{method:'POST',headers:{apikey:cfg.supabasePublishableKey,'Content-Type':'application/json'},body:JSON.stringify(body)});
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      f.reset();ok.style.display='block';
+    }catch(x){err.style.display='block'}
+    finally{btn.disabled=false;btn.textContent='Send enquiry'}
   });
 }
 </script>
