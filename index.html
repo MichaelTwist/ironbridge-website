@@ -38,21 +38,22 @@
 
 <main id="top">
   <section class="hero">
-    <div class="copy">
-      <p class="strap"><span class="ai">Artificial intelligence.</span> <span class="cs">Real common sense.</span></p>
-      <h1>Fix the process first. Then put AI to work where it pays.</h1>
-      <p class="lead">We help small and growing businesses find the hours and pounds their everyday work is losing, fix the way it flows, then add AI that pays for itself. Plain English, fixed prices, and nothing you can't run once we've gone.</p>
-      <div class="btns">
-        <a class="btn p" href="#contact">Book a free 30-minute call</a>
-        <a class="btn s" href="#approach">How we work</a>
-      </div>
-    </div>
     <figure class="vid">
-      <video id="hv" muted playsinline preload="auto" poster="assets/hero-video-start.jpg" aria-label="An old iron truss bridge over a river lights up as a digital network, revealing a future city on the far bank.">
+      <video id="hv" muted playsinline preload="auto" aria-label="An old iron truss bridge over a river lights up as a digital network in front of a future city, ending on the IronBridge Applied Solutions logo and the line Artificial intelligence. Real common sense.">
         <source src="assets/hero-video.mp4" type="video/mp4">
       </video>
       <button id="replay" class="replay" type="button" hidden>Play again</button>
     </figure>
+    <div class="wrap hero-copy">
+      <h1>Fix the process first. Then put AI to work where it pays.</h1>
+      <div>
+        <p class="lead">We help small and growing businesses find the hours and pounds their everyday work is losing, fix the way it flows, then add AI that pays for itself. Plain English, fixed prices, and nothing you can't run once we've gone.</p>
+        <div class="btns">
+          <a class="btn p" href="#contact">Book a free 30-minute call</a>
+          <a class="btn s" href="#approach">How we work</a>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="band ages" id="story">
@@ -183,7 +184,7 @@
 {
   const v=document.getElementById('hv'),rb=document.getElementById('replay');
   const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(still){v.poster='assets/hero-video-end.jpg';v.removeAttribute('autoplay');rb.hidden=false}
+  if(still){v.poster='assets/hero-video-end.jpg';rb.hidden=false}
   else{v.play().catch(()=>{rb.hidden=false})}
   v.addEventListener('ended',()=>{rb.hidden=false});
   rb.addEventListener('click',()=>{rb.hidden=true;v.currentTime=0;v.play().catch(()=>{rb.hidden=false})});
