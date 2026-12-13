@@ -139,3 +139,8 @@ button.btn:disabled{opacity:.7;cursor:wait}
 .card.wide{grid-column:1/-1}
 .safe{margin-top:28px;padding:24px 28px;border-left:4px solid var(--blue);background:#fff;border-radius:4px}
 .safe p{margin-bottom:0}
+.story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.film{margin:0;position:sticky;top:24px}
+.film video{width:100%;aspect-ratio:16/9;display:block;border-radius:6px;background:var(--navy)}
+.film figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+@media(max-width:900px){.story-grid{grid-template-columns:minmax(0,1fr)}.film{position:static}}
