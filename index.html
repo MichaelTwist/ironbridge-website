@@ -4,13 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IronBridge Applied Solutions</title>
-<meta name="claude:search" content="Prototype homepage for a UK AI and business-improvement consultancy. Visitors read how the firm fixes processes first and then automates, follow a short story of the four industrial revolutions, see the services and send an enquiry. Off-white page with a red-to-blue bridge logo, a hero photo of an old mill town turning into a future city, and a deep navy footer.">
-<meta name="description" content="IronBridge Applied Solutions helps UK owner-managed businesses fix the process first, then apply AI where it pays. Artificial intelligence. Real common sense.">
+<meta name="claude:search" content="Prototype homepage for a UK process-improvement and AI consultancy for small and medium-sized businesses. Visitors read the industrial-revolutions story, the five-stage FORGE way of working, services, who it helps and an About section, then send an enquiry. Off-white page with a red-to-blue bridge logo, a hero photo of an old mill town turning into a future city, and a deep navy footer.">
+<meta name="description" content="IronBridge Applied Solutions helps small and medium-sized businesses fix the process first, then put AI to work where it pays. Artificial intelligence. Real common sense.">
 <!-- Favicon placeholder: no favicon yet, by design. Swap this blank icon when one is approved. -->
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:title" content="IronBridge Applied Solutions">
+<meta property="og:description" content="Fix the process first, then put AI to work where it pays. Artificial intelligence. Real common sense.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"IronBridge Applied Solutions","slogan":"Artificial intelligence. Real common sense.","areaServed":"GB","description":"Process improvement and practical AI for small and medium-sized businesses."}</script>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -21,7 +26,7 @@
     <a class="logo" href="#top" aria-label="IronBridge Applied Solutions, home"><img src="assets/logo-light.svg" alt="IronBridge Applied Solutions" width="260" height="121"></a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="#approach">Approach</a></li>
+        <li><a href="#approach">How we work</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#who">Who we help</a></li>
         <li><a href="#about">About</a></li>
@@ -35,10 +40,10 @@
   <section class="hero">
     <div class="copy">
       <p class="strap"><span class="ai">Artificial intelligence.</span> <span class="cs">Real common sense.</span></p>
-      <h1>A bridge from the way you work today to the business you want to run tomorrow.</h1>
-      <p class="lead">We help owner-managed businesses fix the process first, then put AI to work where it pays for itself. No hype, no black boxes, and nothing you can't run once we've gone.</p>
+      <h1>Fix the process first. Then put AI to work where it pays.</h1>
+      <p class="lead">We help small and growing businesses find the hours and pounds their everyday work is losing, fix the way it flows, then add AI that pays for itself. Plain English, fixed prices, and nothing you can't run once we've gone.</p>
       <div class="btns">
-        <a class="btn p" href="#contact">Book a discovery call</a>
+        <a class="btn p" href="#contact">Book a free 30-minute call</a>
         <a class="btn s" href="#approach">How we work</a>
       </div>
     </div>
@@ -48,10 +53,16 @@
   <section class="band ages" id="story">
     <div class="wrap">
       <h2>Every industrial revolution needed a bridge.</h2>
-      <p>Each age brought a new kind of power. The firms that did well weren't the ones that bought it first. They were the ones that worked out how to use it well. The fourth revolution is no different.</p>
+      <div class="story">
+        <p>In 1779, ironworkers on the River Severn raised the world's first iron bridge. It didn't invent iron or steam. It showed people how to use them.</p>
+        <p>Every revolution since has worked the same way. Steam, electricity and computers didn't reward the firms that bought them first. They rewarded the firms that understood their own work well enough to put the new power in the right place.</p>
+        <p>Artificial intelligence is the fourth revolution. It can read, write, sort and decide, and every business is being told to use it. But put AI on a broken process and you just get the same mess, faster.</p>
+        <p>So we start with the work. We map how your jobs, quotes, invoices and enquiries really flow, find where time and money leak, and fix the process. Then we add AI, sized to the job and priced up front.</p>
+        <p class="kicker">The technology is new. The common sense isn't. IronBridge is the bridge between the two.</p>
+      </div>
       <div class="span">
         <div class="age"><div class="when">1st · late 1700s</div><h3>Iron and steam</h3><p>Mills, foundries and the first iron bridges. Work moved from hand to machine.</p></div>
-        <div class="age"><div class="when">2nd · late 1800s</div><h3>Electricity and the line</h3><p>Mass production and standard methods. Work was measured and organised.</p></div>
+        <div class="age"><div class="when">2nd · late 1800s</div><h3>Electricity and the production line</h3><p>Mass production and standard methods. Work was measured and organised.</p></div>
         <div class="age"><div class="when">3rd · late 1900s</div><h3>Computers</h3><p>Automation, software and the internet. Information started to move faster than goods.</p></div>
         <div class="age now"><div class="when">4th · now</div><h3>Artificial intelligence</h3><p>Systems that read, write and decide. Powerful, but only as good as the process it sits on.</p></div>
       </div>
@@ -60,14 +71,15 @@
 
   <section class="band" id="approach">
     <div class="wrap">
-      <h2>Process first. Then automate.</h2>
-      <p>Put AI on a broken process and you get the same mess, only faster. So we start where improvement always starts: on the shop floor, in the office, with the people who do the work, using proven Lean Six Sigma methods.</p>
-      <div class="steps">
-        <div class="step"><div class="k">Understand</div><h3>See the real process</h3><p>We map how work actually flows, where time and money leak, and what your people already know.</p></div>
-        <div class="step"><div class="k">Improve</div><h3>Fix it properly</h3><p>Remove waste and rework first. Many gains come before any technology is bought.</p></div>
-        <div class="step"><div class="k">Automate</div><h3>Apply AI where it pays</h3><p>Only then do we add AI and automation, sized to the job and costed up front.</p></div>
-        <div class="step"><div class="k">Sustain</div><h3>Make it stick</h3><p>Clear ownership, simple measures and training, so the gains last after we leave.</p></div>
-      </div>
+      <h2>How we work: FORGE</h2>
+      <p>Every job follows the same five steps. You forge iron before you build with it.</p>
+      <ol class="forge">
+        <li class="f found"><span class="lt">F</span><h3>Find</h3><p>We find where your time and money go, by mapping how the work really flows with the people who do it.</p></li>
+        <li class="f found"><span class="lt">O</span><h3>Order</h3><p>We put the process in order: remove waste and rework, and make sure it's safe, legal and written down.</p></li>
+        <li class="f loop"><span class="lt">R</span><h3>Reimagine</h3><p>We work out where AI and automation will genuinely pay, and cost it up front.</p></li>
+        <li class="f loop"><span class="lt">G</span><h3>Gauge</h3><p>We run a short trial on your own work and measure the result in hours and pounds.</p></li>
+        <li class="f loop"><span class="lt">E</span><h3>Embed</h3><p>We roll out what works, train your team, and make it stick. Then we move on to the next process.</p></li>
+      </ol>
     </div>
   </section>
 
@@ -75,10 +87,15 @@
     <div class="wrap">
       <h2>What we do</h2>
       <div class="svc">
-        <div class="card"><h3>Business improvement</h3><p>Lean Six Sigma for owner-managed firms, without the jargon.</p><ul><li>Process mapping and waste reviews</li><li>Problem solving on quality, delays and cost</li><li>Simple KPIs your team will actually use</li></ul></div>
-        <div class="card"><h3>AI readiness and strategy</h3><p>A straight answer on where AI will help you, and where it won't.</p><ul><li>AI opportunity review</li><li>Costed, prioritised roadmap</li><li>Data and tool readiness checks</li></ul></div>
-        <div class="card"><h3>Automation and AI solutions</h3><p>We build and hand over working tools, not slide decks.</p><ul><li>Workflow and document automation</li><li>AI assistants trained on your own knowledge</li><li>Integrations with the systems you already use</li></ul></div>
-        <div class="card"><h3>Responsible AI and governance</h3><p>Use AI safely, legally and with your customers' trust.</p><ul><li>AI use policies and staff guidance</li><li>Data protection and risk checks</li><li>Practical alignment with ISO/IEC 42001</li></ul></div>
+        <div class="card"><h3>Quick Start</h3><p>A half day with you and your team. Safe, practical use of everyday AI tools on your own work, three quick wins, and a one-page plan.</p></div>
+        <div class="card"><h3>Process and AI Review</h3><p>We map the two or three processes costing you most, put a pound value on the waste, and give you ranked, costed fixes.</p></div>
+        <div class="card"><h3>Fix and Trial</h3><p>We fix the process, then build a working automation in the tools you already use, trial it on real work, and train your staff.</p></div>
+        <div class="card"><h3>Build and Embed</h3><p>A full working version connected to your systems, with a written procedure, a risk check and 30 days' support.</p></div>
+        <div class="card wide"><h3>Improvement Partner</h3><p>Monthly support to keep improving: a check-in, tweaks, and one new small automation each month.</p></div>
+      </div>
+      <div class="safe">
+        <h3>Safe AI, built in</h3>
+        <p>We run IronBridge on an integrated management system working towards ISO 27001, ISO/IEC 42001 and ISO 9001, and Cyber Essentials. Your data stays yours, and every AI tool we use or build is checked for risk first.</p>
       </div>
     </div>
   </section>
@@ -86,18 +103,19 @@
   <section class="band" id="who">
     <div class="wrap who">
       <div>
-        <h2>Built for owner-managed businesses</h2>
-        <p>We work with UK SMEs across all sectors, from manufacturers and engineering firms to professional services and trades. Our roots are in heavy industry, so we're at home on a factory floor as much as in an office.</p>
-        <p>If you're the person who signs off the spend and lives with the result, we're built for you.</p>
+        <h2>Built for businesses that run on real work</h2>
+        <p>We work with businesses of every kind, smaller businesses first: trades and construction, professional services, shops and hospitality, manufacturers and more. If you're the person who signs off the spend and lives with the result, we're built for you.</p>
+        <p>We work face to face across the North West and by video across the UK.</p>
       </div>
       <div>
         <h3>You might recognise some of these</h3>
         <ul class="signs">
-          <li>Good people spend hours re-keying the same data</li>
-          <li>Quotes, orders or reports take longer than they should</li>
-          <li>Everyone says "we should be using AI", but nobody knows where to start</li>
-          <li>You've bought software that never quite delivered</li>
-          <li>Knowledge sits in a few people's heads</li>
+          <li>Quotes and estimates take hours, and some never go out.</li>
+          <li>Invoices go out late and chasing payment eats your week.</li>
+          <li>Good people spend their day re-keying the same information.</li>
+          <li>Enquiries get missed, or answered too late to win the job.</li>
+          <li>Everyone says "we should be using AI", but nobody knows where to start.</li>
+          <li>Know-how sits in one or two people's heads.</li>
         </ul>
       </div>
     </div>
@@ -105,10 +123,10 @@
 
   <section class="band about" id="about">
     <div class="wrap">
-      <h2>Industrial heritage, applied intelligence</h2>
-      <p>IronBridge was founded by Mike Twist. Mike's career started in steelworks and ran through excavation, welding and fabrication, and plant hire, where he became managing director of a vacuum excavation and plant hire business turning over around £14.6m. Years on the tools and in the boardroom taught him one thing above all: improvement comes from understanding the process and the people before you reach for new technology.</p>
-      <p>He has led Lean and Lean Six Sigma improvement in real operations, and has since added AI to that toolkit, through the University of Oxford's AI programme, ISO/IEC 42001 study and Anthropic's Claude training. IronBridge brings the two together for owner-managed businesses that want results, not experiments.</p>
-      <p class="note">Draft for Mike to confirm: career history and turnover figure, Lean Six Sigma belt, exact Oxford course title, and whether to add a photo.</p>
+      <h2>From the steelworks to the boardroom</h2>
+      <p>IronBridge Applied Solutions was founded by Mike Twist. Mike started in the steelworks and worked through excavation, welding and fabrication, and plant hire, becoming managing director of a vacuum excavation and plant hire business turning over around £14.6m. He has priced jobs, chased invoices, hired people and fixed what was going wrong, leading Lean Six Sigma improvement in real operations.</p>
+      <p>He has since added AI to that toolkit through the University of Oxford's AI programme, ISO/IEC 42001 study and Anthropic's Claude training. IronBridge brings the two together, for businesses that want results, not experiments.</p>
+      <p class="note">Draft for Mike to confirm: career order, turnover figure, Lean Six Sigma belt, Oxford course title, and whether to add a photo.</p>
     </div>
   </section>
 
@@ -142,7 +160,7 @@
     <div>
       <p class="strap"><span class="ai">Artificial intelligence.</span> <span class="cs">Real common sense.</span></p>
       <p>IronBridge Applied Solutions Limited. Company registration and ICO details to follow.</p>
-      <p><a href="#approach">Approach</a> · <a href="#services">Services</a> · <a href="#who">Who we help</a> · <a href="#about">About</a> · <a href="#contact">Contact</a> · <a href="privacy.html">Privacy notice</a></p>
+      <p><a href="#approach">How we work</a> · <a href="#services">Services</a> · <a href="#who">Who we help</a> · <a href="#about">About</a> · <a href="#contact">Contact</a> · <a href="privacy.html">Privacy notice</a></p>
     </div>
   </div>
 </footer>

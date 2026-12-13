@@ -3,6 +3,11 @@
    PICTURE: the old mill town to future city hero, with the truss bridge crossing the river.
    COLOUR and TYPE: brand palette only (Off-White, Charcoal, Iron Red, Network Blue, Deep Navy); Montserrat 600/400.
    LAYOUT: logo bar, split hero, four-ages timeline, method, services, who we help, about, contact, navy footer. */
+@font-face{font-family:Montserrat;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/montserrat-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format('woff2')}
 :root{color-scheme:light;--bg:#FBFAF7;--ink:#2B3238;--red:#A5291A;--blue:#1A7FE2;--navy:#030812;--warm:#F2F0ED;--line:#E3E0DA;--soft:#F3F1EC;--muted:#59626B}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
@@ -24,7 +29,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:2
 nav ul{display:flex;flex-wrap:wrap;gap:6px 26px;list-style:none;margin:0;padding:0}
 nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:10px 0;display:inline-block}
 nav a:hover{color:var(--blue)}
-nav .cta{background:var(--blue);color:#fff;padding:10px 18px;border-radius:4px}
+nav .cta{background:var(--blue);color:#fff;padding:9px 18px;border-radius:4px;font-size:19px;font-weight:700}
 nav .cta:hover{color:#fff;background:#1468BA}
 
 /* Hero */
@@ -34,7 +39,7 @@ nav .cta:hover{color:#fff;background:#1468BA}
 .strap span{white-space:nowrap}.strap .ai{color:var(--blue);font-weight:300}.strap .cs{color:var(--red);font-weight:700}
 .hero .lead{font-size:18px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
-.btn{display:inline-block;padding:13px 22px;border-radius:4px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid var(--blue);min-height:44px}
+.btn{display:inline-block;padding:12px 22px;border-radius:4px;font-weight:700;font-size:19px;text-decoration:none;border:2px solid var(--blue);min-height:44px}
 .btn.p{background:var(--blue);color:#fff}.btn.p:hover{background:#1468BA;border-color:#1468BA}
 .btn.s{color:var(--ink);border-color:var(--ink)}.btn.s:hover{background:var(--ink);color:#fff}
 .hero figure{margin:0;position:relative;min-height:420px}
@@ -115,3 +120,19 @@ footer a{color:#8CC4FA}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 #err{display:none;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);padding:16px 18px;border-radius:4px}
 button.btn:disabled{opacity:.7;cursor:wait}
+
+/* FORGE */
+.forge{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.f{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:20px 18px 8px}
+.f.loop{border-top-color:var(--blue)}
+.f .lt{display:block;font-size:34px;font-weight:700;line-height:1;color:var(--red);margin-bottom:10px}
+.f.loop .lt{color:var(--blue)}
+.f p{font-size:15px}
+.forge-key{margin-top:20px}
+.forge-key p{font-size:15.5px}
+@media(max-width:1000px){.forge{grid-template-columns:repeat(2,minmax(0,1fr))}.f.found:nth-child(2){grid-column:auto}}
+@media(max-width:600px){.forge{grid-template-columns:minmax(0,1fr)}.btn,nav .cta{font-size:18.7px}}
+.story{max-width:68ch}.story .kicker{font-weight:600;font-size:18px}
+.card.wide{grid-column:1/-1}
+.safe{margin-top:28px;padding:24px 28px;border-left:4px solid var(--blue);background:#fff;border-radius:4px}
+.safe p{margin-bottom:0}
