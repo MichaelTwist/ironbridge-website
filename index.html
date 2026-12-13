@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IronBridge Applied Solutions</title>
-<meta name="claude:search" content="Prototype homepage for a UK process-improvement and AI consultancy for small and medium-sized businesses. Visitors read the industrial-revolutions story, the five-stage FORGE way of working, services, who it helps and an About section, then send an enquiry. Off-white page with a red-to-blue bridge logo, a hero photo of an old mill town turning into a future city, and a deep navy footer.">
+<meta name="claude:search" content="Prototype homepage for a UK process-improvement and AI consultancy for small and medium-sized businesses. Visitors read the industrial-revolutions story, the five-stage FORGE way of working, services, who it helps and an About section, then send an enquiry. Off-white page with a red-to-blue bridge logo, a hero video of an iron bridge lighting up as a digital network in front of a future city, and a deep navy footer.">
 <meta name="description" content="IronBridge Applied Solutions helps small and medium-sized businesses fix the process first, then put AI to work where it pays. Artificial intelligence. Real common sense.">
 <!-- Favicon placeholder: no favicon yet, by design. Swap this blank icon when one is approved. -->
 <link rel="icon" href="data:,">
@@ -47,7 +47,12 @@
         <a class="btn s" href="#approach">How we work</a>
       </div>
     </div>
-    <figure><img src="assets/hero.jpg" alt="A river town of red-brick mills and chimneys, joined by an iron truss bridge that turns into a glowing digital network as it reaches a future city on the far bank."></figure>
+    <figure class="vid">
+      <video id="hv" muted playsinline preload="auto" poster="assets/hero-video-start.jpg" aria-label="An old iron truss bridge over a river lights up as a digital network, revealing a future city on the far bank.">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+      <button id="replay" class="replay" type="button" hidden>Play again</button>
+    </figure>
   </section>
 
   <section class="band ages" id="story">
@@ -167,6 +172,14 @@
 
 <script src="assets/config.js"></script>
 <script>
+{
+  const v=document.getElementById('hv'),rb=document.getElementById('replay');
+  const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still){v.poster='assets/hero-video-end.jpg';v.removeAttribute('autoplay');rb.hidden=false}
+  else{v.play().catch(()=>{rb.hidden=false})}
+  v.addEventListener('ended',()=>{rb.hidden=false});
+  rb.addEventListener('click',()=>{rb.hidden=true;v.currentTime=0;v.play().catch(()=>{rb.hidden=false})});
+}
 {
   const f=document.getElementById('enq'),ok=document.getElementById('sent'),err=document.getElementById('err'),btn=f.querySelector('button');
   const cfg=window.IB_CONFIG||{};
