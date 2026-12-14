@@ -205,3 +205,25 @@ button.btn:disabled{opacity:.7;cursor:wait}
 .forge2 + .note{margin-top:16px}
 nav .login{border:1px solid var(--blue);border-radius:4px;padding:9px 16px;font-weight:600}
 nav .login:hover{background:rgba(26,127,226,.15);color:var(--ink)}
+
+/* FORGE model graphic (Option 2, approved by Mike 14 Dec) */
+.fmodel{margin:28px 0 8px}
+.fsvg{display:block;width:100%;height:auto}
+.fsvg text{font-family:Montserrat,Arial,sans-serif;fill:var(--ink)}
+.fsvg .lbl{font-size:17px;font-weight:600}.fsvg .sm{font-size:14px;fill:var(--muted)}
+.fsvg.armed .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
+.fsvg.play .draw{animation:fdraw var(--dur,1.6s) ease-out forwards;animation-delay:var(--d,0s)}
+.fsvg.armed .pop{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.4)}
+.fsvg.play .pop{animation:fpop .5s cubic-bezier(.3,1.6,.5,1) forwards;animation-delay:var(--d,0s)}
+.fsvg.armed .fade{opacity:0}
+.fsvg.play .fade{animation:ffade .6s ease forwards;animation-delay:var(--d,0s)}
+.fsvg .heat{opacity:0}
+.fsvg.play .heat{animation:fheat 4s ease-in-out 2 forwards;animation-delay:var(--d,0s)}
+.fsvg .spark{stroke-dasharray:30 1200;stroke-dashoffset:30;opacity:0}
+.fsvg.play .spark{animation:fspark 3s linear infinite 2.6s}
+@keyframes fdraw{to{stroke-dashoffset:0}}@keyframes fpop{to{opacity:1;transform:scale(1)}}@keyframes ffade{to{opacity:1}}
+@keyframes fheat{0%,100%{opacity:0}20%,40%{opacity:1}60%{opacity:0}}
+@keyframes fspark{0%{stroke-dashoffset:30;opacity:1}100%{stroke-dashoffset:-1200;opacity:1}}
+@media(prefers-reduced-motion:reduce){.fsvg .pop,.fsvg .fade{opacity:1;transform:none}.fsvg .draw{stroke-dashoffset:0}.fsvg.play *{animation:none!important}}
+.fmodel + .overview{display:none}
+@media(max-width:760px){.fmodel{display:none}.fmodel + .overview{display:grid}}
