@@ -2,22 +2,16 @@
    IDEA: a bridge drawing: span by span, from proven iron to applied intelligence.
    PICTURE: the old mill town to future city hero, with the truss bridge crossing the river.
    COLOUR and TYPE: brand palette only (Off-White, Charcoal, Iron Red, Network Blue, Deep Navy); Montserrat 600/400.
-   LAYOUT: logo bar, split hero, four-ages timeline, method, services, who we help, about, contact, navy footer. */
+   DARK ONLY. LAYOUT: logo bar, split hero, four-ages timeline, method, services, who we help, about, contact, navy footer. */
 @font-face{font-family:Montserrat;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/montserrat-latin-300-normal.woff2) format('woff2')}
 @font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:Montserrat;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:Montserrat;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:Montserrat;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format('woff2')}
-:root{color-scheme:light;--bg:#FBFAF7;--ink:#2B3238;--red:#A5291A;--redtx:#A5291A;--blue:#1A7FE2;--navy:#030812;--warm:#F2F0ED;--line:#E3E0DA;--soft:#F3F1EC;--muted:#59626B;--panel:#fff;--field:#B9B5AE}
-/* Dark mode: Deep Navy ground, Warm White text; Iron Red only for large marks and rules, never small text (brand guidelines) */
-:root[data-theme=dark]{color-scheme:dark;--bg:#030812;--ink:#F2F0ED;--red:#B42D1A;--redtx:#F2F0ED;--soft:#08111F;--line:#1C2838;--muted:#AEB8C3;--panel:#0C1727;--field:#3A4A5E}
-.logo .on-dark{display:none}
-:root[data-theme=dark] .logo .on-light{display:none}
-:root[data-theme=dark] .logo .on-dark{display:block}
-.mode{background:none;border:1px solid var(--line);color:var(--ink);font:500 14px Montserrat,Arial,sans-serif;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
-.mode:hover{border-color:var(--ink)}
-:root[data-theme=dark] footer{border-top:1px solid var(--line)}
-:root[data-theme=dark] .strap .cs{color:var(--warm)}
+/* Dark only (Mike, 14 Dec 2026): Deep Navy ground, Warm White text; Iron Red only for large marks and rules, never small text */
+:root{color-scheme:dark;--red:#B42D1A;--blue:#1A7FE2;--navy:#030812;--warm:#F2F0ED;--bg:#030812;--ink:#F2F0ED;--red:#B42D1A;--redtx:#F2F0ED;--soft:#08111F;--line:#1C2838;--muted:#AEB8C3;--panel:#0C1727;--field:#3A4A5E}
+footer{border-top:1px solid var(--line)}
+.strap .cs{color:var(--warm)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,Arial,sans-serif;overflow-x:clip}
