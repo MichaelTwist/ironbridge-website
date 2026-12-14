@@ -39,8 +39,12 @@ nav .cta:hover{color:#fff;background:#1468BA}
 .replay{position:absolute;right:16px;bottom:16px;background:rgba(3,8,18,.72);color:#F2F0ED;border:1px solid rgba(242,240,237,.5);border-radius:4px;font:600 15px Montserrat,Arial,sans-serif;padding:10px 16px;min-height:44px;cursor:pointer}
 .replay:hover{background:rgba(3,8,18,.9)}
 .replay:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.hero-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start;padding-block:clamp(32px,5vw,64px)}
-.hero-copy h1{margin:0}
+.hero-copy{text-align:center;padding-block:clamp(32px,5vw,64px)}
+.hero-copy h1{margin:0 auto 10px;max-width:none}
+.hero-copy p{margin-left:auto;margin-right:auto}
+.hero-copy .l2{font-size:clamp(20px,2.2vw,26px);font-weight:600;color:var(--blue);margin-bottom:4px}
+.hero-copy .l3{font-size:clamp(17px,1.6vw,20px);margin-bottom:22px}
+.hero-copy .btns{justify-content:center}
 .hero .lead{font-size:18px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
 .btn{display:inline-block;padding:12px 22px;border-radius:4px;font-weight:700;font-size:19px;text-decoration:none;border:2px solid var(--blue);min-height:44px}
@@ -103,7 +107,6 @@ footer .strap .cs{color:var(--warm)}
 footer a{color:#8CC4FA}
 
 @media(max-width:900px){
-  .hero-copy{grid-template-columns:minmax(0,1fr)}
   .span,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .span::before{display:none}
   .step{border-right:0;padding-left:0;border-bottom:1px solid var(--line)}
